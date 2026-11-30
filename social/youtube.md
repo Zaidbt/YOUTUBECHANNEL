@@ -187,3 +187,10 @@ Description:
 One ball. A heart made of 446 bricks. Every brick it breaks gives you one more ball. It crawls at first… then it explodes: 10 balls, 100, 300… and then the last 5 bricks refuse to die. Guess how many seconds it takes before the end! Every brick you hear breaking is a note. 🔊
 #satisfying #oddlysatisfying #simulation #asmr #shorts
 Tags: satisfying simulation, 1 ball vs bricks, brick breaker, every brick +1 ball, exponential growth, oddly satisfying, ball simulation, asmr, satisfying video, 8bitloop, shorts
+
+## Can it escape all 10 rings? (out/escape.mp4)
+Title: Can it escape all 10 rings? 🎶 listen to the bounces #shorts
+Description:
+One ball, 10 spinning rings, each with one small gap. Every time a ball slips through, the ring shatters and you get +1 ball. Sound on 🔊 every bounce plays the next note of "In the Hall of the Mountain King" (Grieg, 1875). More balls = more bounces, so the song speeds up on its own, just like the original. Did you recognise it before the last ring? 👇
+#satisfying #oddlysatisfying #simulation #music #shorts
+Tags: ball escape rings, can it escape, spinning rings, ball simulation, satisfying simulation, in the hall of the mountain king, grieg, bouncing ball music, oddly satisfying, asmr, 8bitloop, shorts

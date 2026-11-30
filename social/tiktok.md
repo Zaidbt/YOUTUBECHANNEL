@@ -108,3 +108,7 @@ Steady ×1.5 or a coin flip ×3 / ÷2? 🪙 Pick a side 👈👉 6 heads, 6 tail
 ## 1 ball vs a heart of bricks (out/bricks.mp4)
 1 ball vs 446 bricks, every brick = +1 ball 💥 guess the time 👇 sound on 🔊
 #satisfying #oddlysatisfying #simulation #asmr #brickbreaker #fyp
+
+## Can it escape all 10 rings? (out/escape.mp4)
+Can it escape all 10 rings? 🌈 every bounce = the next note 🎶 name the song 👇 sound on 🔊
+#satisfying #oddlysatisfying #simulation #music #asmr #fyp
