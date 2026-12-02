@@ -194,3 +194,10 @@ Description:
 One ball, 10 spinning rings, each with one small gap. Every time a ball slips through, the ring shatters and you get +1 ball. Sound on 🔊 every bounce plays the next note of "In the Hall of the Mountain King" (Grieg, 1875). More balls = more bounces, so the song speeds up on its own, just like the original. Did you recognise it before the last ring? 👇
 #satisfying #oddlysatisfying #simulation #music #shorts
 Tags: ball escape rings, can it escape, spinning rings, ball simulation, satisfying simulation, in the hall of the mountain king, grieg, bouncing ball music, oddly satisfying, asmr, 8bitloop, shorts
+
+## 10 rings, 30 seconds (out/clock.mp4)
+Title: 10 rings. 30 seconds. The doors only open on the beat ⏱️ #shorts
+Description:
+The rule: escape all 10 spinning rings before the clock hits zero. Each ring's door only opens on the beat, and every ring you break gives you +1 ball. It flies through the first four… then gets stuck with the clock running. Sound on 🔊 every ring opens the filter and unlocks a new layer of the track, so the song is only complete if it gets out. Did you think it would make it? 👇
+#satisfying #oddlysatisfying #simulation #music #shorts
+Tags: ball escape rings, 30 second challenge, beat the clock, spinning rings, ball simulation, satisfying simulation, filter house, music visualizer, oddly satisfying, asmr, 8bitloop, shorts

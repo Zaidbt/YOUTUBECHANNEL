@@ -531,3 +531,14 @@ Name the song before the last ring 👇
 #satisfying #oddlysatisfying #simulation #asmr #satisfyingvideo
 
 Extra tags (optional): #mountainking #grieg #bouncingball #8bitloop #reels
+
+## 10 rings, 30 seconds (out/clock.mp4)
+10 rings. 30 seconds. ⏱️
+
+The doors only open on the beat, and every ring unlocks a new layer of the song 🔊
+
+Made it or not? Watch the clock 👀👇
+
+#satisfying #oddlysatisfying #simulation #asmr #satisfyingvideo
+
+Extra tags (optional): #beattheclock #frenchhouse #musicvisualizer #8bitloop #reels

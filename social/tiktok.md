@@ -112,3 +112,7 @@ Steady ×1.5 or a coin flip ×3 / ÷2? 🪙 Pick a side 👈👉 6 heads, 6 tail
 ## Can it escape all 10 rings? (out/escape.mp4)
 Can it escape all 10 rings? 🌈 every bounce = the next note 🎶 name the song 👇 sound on 🔊
 #satisfying #oddlysatisfying #simulation #music #asmr #fyp
+
+## 10 rings, 30 seconds (out/clock.mp4)
+10 rings, 30 seconds ⏱️ doors open only on the beat, every ring unlocks the song 🔊 made it? 👇
+#satisfying #oddlysatisfying #simulation #music #beattheclock #fyp

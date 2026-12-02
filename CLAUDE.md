@@ -81,6 +81,10 @@ Python sims (numba physics) rendered with skia (neon orbs + bloom), sound built 
 Race format (043): give a real intro before anything moves: "PICK A SIDE!" alone, then 3-2-1-GO, then the race
 (user: don't start the action under the hook). Hype callouts during the race, few words, big stamps.
 Always verify motion per second after concatenating chunks (a frozen render was sent once).
+Dec 2 feedback on 046 (escape rings): style + idea good, but "can it escape?" is childish (obviously yes, no stakes)
+→ give REAL stakes (a clock / a race with an uncertain end, 047: 30 s timer, made it with 0.43 s left). Melody notes
+fired at random bounce times sounded "dérangé": keep a steady groove; make the sim land events ON the beat (047: ring
+doors only open on the beat) and let events unlock layers / open the filter instead of firing free-time notes.
 
 ## Rejected (Nov 20): "random average, very low content" — vibration / Face ID / lock / pen / microwave
 User: same phone-notification template on random subjects, a bit childish, "for dummies", basic knowledge with drawings.
@@ -127,7 +131,7 @@ focus 100 % on execution quality (ask for a reference reel to match shot by shot
   `PixelArtCanvas`. 1–3 short lines, one label per ~2 bars (≥ 2.5 s), colour-code words to match what's on screen.
 - **Every video gets a different hyped rhythm/genre** (done so far: 120 BPM chiptune, 150 BPM four-on-the-floor
   hyper, 170 BPM drum & bass, 140 BPM jersey club / trap with 808s, 130 BPM UK garage 2-step,
-  130 BPM funk carioca, 144 BPM "funk 150", 128 BPM phonk, 128 BPM clean melodic house, 120 BPM stereo nu-disco, 112 BPM melodic afro house, 120 BPM clean synthwave, 96 BPM lo-fi neo-soul (music that goes under), 96 BPM dembow, 108 BPM electro-funk quiz, 126 BPM electro swing, 118 BPM 80s synth-pop (Ariana x Weeknd style; user asked for it), 142 BPM UK drill, 130 BPM big beat, 116 BPM future funk, 155 BPM Eurobeat, 92 BPM trap-soul, 124 BPM minimal tech house, 88 BPM boom-bap heist, 112 BPM amapiano, 140 BPM future bass. User wants bold but NOT noisy: they hated a distorted rave mix (hoover, acid, noise sweeps,
+  130 BPM funk carioca, 144 BPM "funk 150", 128 BPM phonk, 128 BPM clean melodic house, 120 BPM stereo nu-disco, 112 BPM melodic afro house, 120 BPM clean synthwave, 96 BPM lo-fi neo-soul (music that goes under), 96 BPM dembow, 108 BPM electro-funk quiz, 126 BPM electro swing, 118 BPM 80s synth-pop (Ariana x Weeknd style; user asked for it), 142 BPM UK drill, 130 BPM big beat, 116 BPM future funk, 155 BPM Eurobeat, 92 BPM trap-soul, 124 BPM minimal tech house, 88 BPM boom-bap heist, 112 BPM amapiano, 140 BPM future bass, 120 BPM French-touch filter house (filter opens per ring, 047). User wants bold but NOT noisy: they hated a distorted rave mix (hoover, acid, noise sweeps,
   master saturation) as "so noisy" — keep mixes clean: punchy clean kick, warm filtered chords, round bass, quiet hats, bell leads). Pick a BPM where `48 s × BPM / 240` is a whole number of bars.
 - **The animation plays the music**: map visual events to instruments/notes (parts = drums, colours/letters = notes)
   from the shared timeline, so what you see is what you hear.
